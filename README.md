@@ -18,8 +18,11 @@
 ├── platform-setup.md     平台选型与扣子 Coze 配置映射
 ├── test-script.md       私有内测剧本（正常用例 + 边界跑偏用例）
 ├── knowledge/           结构化知识库（逐课追加）
-│   ├── lesson01.md      第一课 人之初，性本善
-│   └── lesson01.txt      同内容纯文本副本，便于知识库导入
+│   ├── lesson01.md / .txt　第一课 人之初，性本善
+│   ├── lesson02.md / .txt　第二课 性相近，习相远
+│   ├── lesson03.md / .txt　第三课 苟不教，性乃迁
+│   ├── lesson04.md / .txt　第四课 教之道，贵以专
+│   └── lesson05.md / .txt　第五课 昔孟母，择邻处；子不学，断机杼
 ├── assets/mascot/       定稿形象五视图 + 形象规范
 │   ├── front.webp       正面站立（默认图标）
 │   ├── meditate.webp    打坐闭目（静修领读）
